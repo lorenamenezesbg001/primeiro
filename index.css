@@ -1,0 +1,16 @@
+body {
+    background-color: rgb(129, 80, 40);
+    color: rgb(80, 41, 9);
+    background-image: url(normal.jpg);
+}
+
+a {
+    color: rgb(66, 3, 82);
+    text-decoration: none;
+    font-size: 22px;
+}
+
+a:hover {
+    color: rgb(255, 255, 255);
+    background-color: rgb(54, 110, 22);
+}
